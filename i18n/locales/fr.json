@@ -1,0 +1,322 @@
+{
+    "welcome": "Bienvenue chez GNM",
+    "nav": {
+        "home": "Accueil",
+        "about": "À propos",
+        "services": "Services",
+        "blog": "Blog",
+        "contact": "Contact"
+    },
+    "app": {
+        "seo": {
+            "title": "GNM - Génération Nouveaux Managers",
+            "description": "GNM vous accompagne dans vos projets avec des solutions sur mesure."
+        }
+    },
+    "home": {
+        "seo": {
+            "title": "GNM - Génération Nouveaux Managers | Ingénierie Informatique au Togo",
+            "description": "Société d'ingénierie informatique spécialisée dans l'infrastructure, la sécurité et les solutions d'impression. Votre partenaire digital de confiance à Lomé."
+        }
+    },
+    "hero": {
+        "badge": "Nous sommes inébranlables en affaires",
+        "title": "Propulsez votre",
+        "title_accent": "CROISSANCE",
+        "description": "GNM s'impose comme l'intégrateur de solutions technologiques de pointe et le partenaire stratégique des institutions en quête de performance numérique.",
+        "cta_project": "LANCER UN PROJET",
+        "cta_about": "DÉCOUVRIR GNM"
+    },
+    "services": {
+        "badge": "Nos Domaines d'Intervention",
+        "title": "Une expertise pointue,",
+        "title_accent": "sans compromis.",
+        "p1": {
+            "title": "Solutions Informatiques & Serveurs",
+            "desc": "Fourniture de serveurs critiques, parcs informatiques haute performance et solutions d'impression HP/Canon."
+        },
+        "p2": {
+            "title": "Réseaux & Cybersécurité",
+            "desc": "Audit et déploiement d'infrastructures sécurisées. Protection biométrique et solutions de télécommunications."
+        },
+        "p3": {
+            "title": "Innovation : Agriculture 4.0",
+            "desc": "Pionniers dans l'intégration de drones pour le monitoring agricole et la cartographie de précision."
+        },
+        "p4": {
+            "title": "Industrie, Énergie & BTP",
+            "desc": "Solutions solaires autonomes, monétique d'entreprise et aménagement de mobiliers professionnels."
+        }
+    },
+    "about_short": {
+        "badge": "Héritage & Innovation",
+        "title": "L'excellence IT à l'échelle",
+        "title_accent": "Togolaise.",
+        "description": "Fondée sur une vision de management moderne, GNM n'est pas qu'un prestataire technique. Nous sommes l'architecte de votre résilience numérique.",
+        "cta": "Notre Vision",
+        "stats": {
+            "exp": "Années d'expérience",
+            "clients": "Clients Satisfatits",
+            "partners": "Partenaires Tier-1"
+        }
+    },
+    "stats_section": {
+        "badge": "Chiffres clés",
+        "title": "GNM en quelques",
+        "title_accent": "chiffres",
+        "labels": {
+            "exp": "Années d'expérience",
+            "clients": "Clients satisfaits",
+            "partners": "Partenaires certifiés",
+            "satisfaction": "Taux de satisfaction"
+        }
+    },
+    "partners_section": {
+        "badge": "Nos partenaires",
+        "title": "Des marques de",
+        "title_accent": "référence mondiale",
+        "description": "GNM est partenaire certifié des plus grandes marques technologiques pour vous garantir les meilleures solutions."
+    },
+    "services_section": {
+        "badge": "Nos expertises",
+        "title": "4 pôles de",
+        "title_accent": "services",
+        "description": "Une offre complète pour couvrir l'ensemble de vos besoins technologiques et informatiques.",
+        "learn_more": "En savoir plus",
+        "poles": {
+            "p1": {
+                "title": "Infrastructure IT & Réseaux",
+                "desc": "Conception, déploiement et maintenance de vos infrastructures réseau. Câblage structuré, switches, routeurs, points d'accès Wi-Fi.",
+                "f1": "LAN / WAN",
+                "f2": "Wi-Fi Enterprise",
+                "f3": "Câblage structuré",
+                "f4": "VPN & Sécurité"
+            },
+            "p2": {
+                "title": "Solutions d'Impression",
+                "desc": "Distribution et maintenance de solutions d'impression (HP, Canon). Gestion de parc, consommables et contrats de maintenance.",
+                "f1": "Imprimantes & MFP",
+                "f2": "Gestion de parc",
+                "f3": "Contrats maintenance",
+                "f4": "Consommables agréés"
+            },
+            "p3": {
+                "title": "Cybersécurité",
+                "desc": "Protection de vos systèmes d'information. Pare-feu, antivirus, audit de sécurité, formation des équipes.",
+                "f1": "Firewall & Antivirus",
+                "f2": "Audit sécurité",
+                "f3": "Backup & Recovery",
+                "f4": "Sensibilisation"
+            },
+            "p4": {
+                "title": "Formation & Conseil",
+                "desc": "Formations certifiantes et accompagnement stratégique. Microsoft, Cisco, comptabilité, gestion et management.",
+                "f1": "Certifications IT",
+                "f2": "Formation bureautique",
+                "f3": "Conseil stratégique",
+                "f4": "Support technique"
+            }
+        }
+    },
+    "logos_section": {
+        "partners_badge": "Partenaires Technologiques",
+        "partners_title": "ÉCOSYSTÈME CERTIFIÉ",
+        "clients_badge": "Notre Palmarès de Clients",
+        "clients_title": "Ils construisent leur futur \n avec",
+        "clients_trust": "Plus de 150 institutions \n nous font confiance.",
+        "cta_title": "VOTRE PROCHAINE ÉTAPE \n COMMENCE",
+        "cta_accent": "ICI.",
+        "cta_desc": "Dites-nous comment nous pouvons propulser votre infrastructure.",
+        "cta_button": "PRENDRE CONTACT"
+    },
+    "clients_section": {
+        "badge": "Références",
+        "title": "Ils nous font",
+        "title_accent": "confiance",
+        "description": "Depuis plus de 5 ans, GNM accompagne les plus grandes institutions et entreprises du Togo et de la sous-région.",
+        "bottom_note": "Et bien d'autres structures publiques, privées et ONG à travers le Togo...",
+        "sectors": {
+            "finance": "Finance",
+            "transport": "Transport",
+            "public": "Public",
+            "telecom": "Télécom",
+            "health": "Santé",
+            "energy": "Énergie",
+            "education": "Éducation"
+        }
+    },
+    "cta": {
+        "badge": "Contactez-nous",
+        "title": "Obtenez votre",
+        "title_accent": "devis gratuit",
+        "description": "Notre équipe d'experts répond sous 24h pour analyser vos besoins et vous proposer la solution la mieux adaptée.",
+        "benefits": {
+            "b1": "Réponse en moins de 24h",
+            "b2": "Devis personnalisé et gratuit",
+            "b3": "Experts certifiés disponibles",
+            "b4": "Accompagnement clé en main"
+        },
+        "form": {
+            "title": "Votre demande",
+            "name": "Nom complet *",
+            "email": "Email *",
+            "company": "Entreprise",
+            "phone": "Téléphone",
+            "service": "Service souhaité *",
+            "service_placeholder": "Choisissez un service...",
+            "service_options": {
+                "infra": "Infrastructure IT & Réseaux",
+                "print": "Solutions d'Impression",
+                "cyber": "Cybersécurité",
+                "formation": "Formation & Conseil",
+                "support": "Support & Maintenance",
+                "other": "Autre"
+            },
+            "message": "Votre message",
+            "placeholder_name": "Jean Dupont",
+            "placeholder_email": "jean{'@'}entreprise.com",
+            "placeholder_company": "Votre entreprise",
+            "placeholder_message": "Décrivez votre besoin...",
+            "submit": "Envoyer ma demande",
+            "submitting": "Envoi en cours...",
+            "success_title": "Demande envoyée !",
+            "success_desc": "Nous vous contacterons dans les 24h.",
+            "new_request": "Nouvelle demande"
+        }
+    },
+    "footer": {
+        "description": "GNM - Votre partenaire de confiance pour des solutions innovantes et durables.",
+        "contact_title": "Contact",
+        "follow": "Suivez-nous",
+        "rights": "Tous droits réservés By Neostart.",
+        "address_label": "Hedzranawoe (Près Banque BIA), Lomé"
+    },
+    "about": {
+        "seo": {
+            "title": "À Propos | GNM - Génération Nouveaux Managers",
+            "desc": "Découvrez l'histoire, la vision et les valeurs de GNM. Votre partenaire de confiance pour la transformation digitale au Togo."
+        },
+        "hero": {
+            "badge": "NOTRE IDENTITÉ",
+            "title": "Bâtir le socle de",
+            "title_accent": "votre réussite digitale.",
+            "description": "GNM s'impose comme l'intégrateur de solutions technologiques de pointe et le partenaire stratégique des institutions en quête de performance numérique."
+        },
+        "story": {
+            "title": "Plus qu'une société IT.",
+            "p1": "Depuis plus de 5 ans, GNM accompagne les institutions togolaises dans les défis complexes de l'ère numérique. Notre approche repose sur une synergie unique entre le conseil stratégique et l'expertise technique.",
+            "p2": "Nous croyons que la technologie doit être un moteur invisible mais puissant de votre croissance. C'est pourquoi nous ne nous contentons pas d'installer des solutions ; nous concevons des écosystèmes résilients."
+        },
+        "mission": {
+            "title": "Notre Mission",
+            "desc": "Garantir à nos partenaires professionnels l'accès à la liberté, la mobilité et la modernité via des solutions authentiques et performantes."
+        },
+        "vision": {
+            "title": "Notre Vision",
+            "desc": "Devenir le catalyseur de la transformation numérique en Afrique, référence incontournable au Togo et sur le continent."
+        },
+        "triptyque": {
+            "badge": "Valeurs Fondamentales",
+            "title": "Le Triptyque GNM",
+            "integrity": {
+                "title": "Intégrité",
+                "desc": "Le fondement de notre engagement au quotidien pour une relation durable."
+            },
+            "availability": {
+                "title": "Disponibilité",
+                "desc": "Une présence constante pour garantir la continuité de vos opérations."
+            },
+            "efficiency": {
+                "title": "Efficacité",
+                "desc": "Des résultats concrets et optimisés pour chaque défi technologique."
+            }
+        },
+        "differential": {
+            "badge": "Notre Différentiel",
+            "title": "Pourquoi confier votre IT à GNM ?",
+            "description": "Nous ne vendons pas seulement du matériel, nous construisons des relations de confiance basées sur des résultats mesurables.",
+            "v1": {
+                "title": "Authenticité Garantie",
+                "desc": "Partenariats officiels (HP, Canon, Cisco, MikroTik) éliminant tout risque de contrefaçon."
+            },
+            "v2": {
+                "title": "Expertise Multidisciplinaire",
+                "desc": "Capacité unique à gérer l'informatique, la sécurité et l'innovation sous un même toit."
+            },
+            "v3": {
+                "title": "Disponibilité 24/7",
+                "desc": "Un support technique permanent indispensable pour minimiser vos ruptures de service."
+            },
+            "v4": {
+                "title": "Performance & Prix",
+                "desc": "Chaînes d'approvisionnement optimisées pour des tarifs adaptés au marché africain."
+            }
+        },
+        "cta": {
+            "title": "Prêt à transformer votre infrastructure ?",
+            "button": "CONTACTEZ-NOUS"
+        }
+    },
+    "contact": {
+        "seo": {
+            "title": "Contact | GNM - Votre partenaire IT de proximité",
+            "desc": "Une question ? Un projet ? Contactez l'équipe GNM à Lomé. Nous sommes à votre écoute pour vous accompagner."
+        },
+        "header": {
+            "badge": "Ouvert à la discussion",
+            "title": "PARLONS DE",
+            "title_accent": "VOTRE FUTUR."
+        },
+        "form": {
+            "name": "Nom complet",
+            "email": "Adresse e-mail",
+            "subject": "Sujet de votre message",
+            "project": "Votre vision ou projet",
+            "placeholder_name": "Jean Dupont",
+            "placeholder_email": "jean{'@'}entreprise.tg",
+            "placeholder_project": "Décrivez brièvement vos besoins...",
+            "submit": "ENVOYER LE MESSAGE",
+            "options": {
+                "strat": "Demande de conseil stratégique",
+                "infra": "Infrastructure & Réseaux",
+                "print": "Solutions d'impression",
+                "support": "Support Technique"
+            }
+        },
+        "info": {
+            "labels": {
+                "address": "Siège social",
+                "email": "E-mail professionnel",
+                "phone": "Lignes directes"
+            }
+        }
+    },
+    "blog": {
+        "seo": {
+            "title": "Insights & News | GNM Blog",
+            "desc": "Toutes les dernières actualités sur l'informatique, les réseaux et l'innovation au Togo."
+        },
+        "header": {
+            "badge": "Insights & News",
+            "title": "BLOG &",
+            "title_accent": "ACTUALITÉS",
+            "description": "Décryptages technologiques, guides pratiques et actualités de GNM pour rester à la pointe de l'innovation."
+        },
+        "categories": {
+            "all": "Tous les articles",
+            "actu": "Actualités GNM",
+            "tech": "Technologie IT",
+            "impression": "Impression & Bureautique",
+            "reseau": "Réseaux & Sécurité",
+            "formation": "Formation & Conseil",
+            "partenaires": "Partenaires"
+        },
+        "no_access": "Lecture indisponible"
+    },
+    "blog_card": {
+        "featured": "À la une",
+        "reading_time": "min de lecture",
+        "read_article": "Lire l'article",
+        "read": "Lire"
+    }
+}

@@ -1,0 +1,346 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+/* ============================================
+   THEME TOKENS
+   ============================================ */
+@theme static {
+  --font-sans: 'Inter', 'Public Sans', sans-serif;
+
+  --color-gnm-deep: #FFFFFF;
+  --color-gnm-accent: #F8FAFC;
+  --color-gnm-violet: #8B5CF6;
+  --color-gnm-blue: #3B82F6;
+  --color-gnm-yellow: #FACC15;
+  --color-gnm-text: #0F172A;
+  --color-gnm-text-muted: #64748B;
+}
+
+/* ============================================
+   BASE STYLES
+   ============================================ */
+body {
+  @apply bg-white text-slate-950 font-sans antialiased;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 
+  Global Container Setup
+  Prevents cards and text from touching the edges and centers them elegantly
+*/
+.container {
+  max-width: 1320px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding-left: 1.5rem !important;
+  padding-right: 1.5rem !important;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-left: 3rem !important;
+    padding-right: 3rem !important;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    padding-left: 4rem !important;
+    padding-right: 4rem !important;
+  }
+}
+
+::selection {
+  background: rgba(139, 92, 246, 0.15);
+  color: #0f172a;
+}
+
+/* Smooth default transitions on interactive elements */
+a,
+button,
+[role="button"] {
+  transition: color 0.2s ease, background-color 0.25s ease,
+    border-color 0.2s ease, transform 0.2s ease,
+    box-shadow 0.25s ease, opacity 0.2s ease;
+}
+
+/* ============================================
+   CUSTOM COMPONENTS
+   ============================================ */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06), 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+.text-gradient-premium {
+  background: linear-gradient(135deg, #8B5CF6, #3B82F6, #8B5CF6);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientShift 6s ease infinite;
+}
+
+.glow-orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(100px);
+  pointer-events: none;
+  opacity: 0.2;
+}
+
+/* ============================================
+   SCROLL REVEAL ANIMATIONS
+   The scroll-reveal.client.ts plugin adds `.is-visible`
+   via IntersectionObserver when elements enter the viewport.
+   ============================================ */
+
+/* Initial hidden state */
+.animate-reveal-up,
+.animate-reveal-left,
+.animate-reveal-right,
+.animate-reveal-down,
+.animate-fade-in {
+  opacity: 0;
+  will-change: opacity, transform;
+}
+
+/* Triggered — IntersectionObserver adds this class */
+.animate-reveal-up.is-visible {
+  animation: revealUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-reveal-left.is-visible {
+  animation: revealLeft 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-reveal-right.is-visible {
+  animation: revealRight 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-reveal-down.is-visible {
+  animation: revealDown 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-fade-in.is-visible {
+  animation: fadeIn 0.5s ease forwards;
+}
+
+/* ============================================
+   KEYFRAMES
+   ============================================ */
+@keyframes revealUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes revealLeft {
+  from {
+    opacity: 0;
+    transform: translateX(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes revealRight {
+  from {
+    opacity: 0;
+    transform: translateX(-24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes revealDown {
+  from {
+    opacity: 0;
+    transform: translateY(-24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes glowPulse {
+
+  0%,
+  100% {
+    opacity: 0.15;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.3;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% center;
+  }
+
+  50% {
+    background-position: 100% center;
+  }
+
+  100% {
+    background-position: 0% center;
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-33.33%);
+  }
+}
+
+@keyframes spinLoop {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pingPop {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  75%,
+  100% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-glow-pulse {
+  animation: glowPulse 4s ease-in-out infinite;
+}
+
+.animate-slow-spin {
+  animation: spinLoop 20s linear infinite;
+}
+
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+}
+
+/* Animation delay helpers */
+.delay-75 {
+  animation-delay: 0.075s;
+}
+
+.delay-100 {
+  animation-delay: 0.1s;
+}
+
+.delay-150 {
+  animation-delay: 0.15s;
+}
+
+.delay-200 {
+  animation-delay: 0.2s;
+}
+
+.delay-300 {
+  animation-delay: 0.3s;
+}
+
+.delay-400 {
+  animation-delay: 0.4s;
+}
+
+.delay-500 {
+  animation-delay: 0.5s;
+}
+
+/* ============================================
+   SCROLLBAR
+   ============================================ */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #e2e8f0;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #cbd5e1;
+}
+
+/* ============================================
+   NO-SCROLLBAR UTILITY
+   ============================================ */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

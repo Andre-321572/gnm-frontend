@@ -1,0 +1,321 @@
+{
+    "welcome": "Welcome to GNM",
+    "nav": {
+        "home": "Home",
+        "about": "About",
+        "blog": "Blog",
+        "contact": "Contact"
+    },
+    "app": {
+        "seo": {
+            "title": "GNM - Generation New Managers",
+            "description": "GNM accompanies you in your projects with tailor-made solutions."
+        }
+    },
+    "home": {
+        "seo": {
+            "title": "GNM - Generation New Managers | IT Engineering in Togo",
+            "description": "IT engineering company specialized in infrastructure, security, and printing solutions. Your trusted digital partner in Lome."
+        }
+    },
+    "hero": {
+        "badge": "We are unshakable in business",
+        "title": "Boost your",
+        "title_accent": "GROWTH",
+        "description": "GNM stands out as the leading integrator of cutting-edge technological solutions and the strategic partner for institutions seeking digital performance.",
+        "cta_project": "START A PROJECT",
+        "cta_about": "DISCOVER GNM"
+    },
+    "services": {
+        "badge": "Our Areas of Intervention",
+        "title": "Sharp expertise,",
+        "title_accent": "without compromise.",
+        "p1": {
+            "title": "IT Solutions & Servers",
+            "desc": "Supply of critical servers, high-performance IT fleets and HP/Canon printing solutions."
+        },
+        "p2": {
+            "title": "Networks & Cybersecurity",
+            "desc": "Audit and deployment of secure infrastructures. Biometric protection and telecommunications solutions."
+        },
+        "p3": {
+            "title": "Innovation: Agriculture 4.0",
+            "desc": "Pioneers in the integration of drones for agricultural monitoring and precision mapping."
+        },
+        "p4": {
+            "title": "Industry, Energy & Construction",
+            "desc": "Autonomous solar solutions, corporate electronic payment systems and professional furniture layout."
+        }
+    },
+    "about_short": {
+        "badge": "Heritage & Innovation",
+        "title": "IT Excellence at",
+        "title_accent": "Togolese scale.",
+        "description": "Founded on a modern management vision, GNM is not just a technical provider. We are the architect of your digital resilience.",
+        "cta": "Our Vision",
+        "stats": {
+            "exp": "Years of experience",
+            "clients": "Satisfied Clients",
+            "partners": "Tier-1 Partners"
+        }
+    },
+    "stats_section": {
+        "badge": "Key Figures",
+        "title": "GNM in a few",
+        "title_accent": "figures",
+        "labels": {
+            "exp": "Years of experience",
+            "clients": "Satisfied clients",
+            "partners": "Certified partners",
+            "satisfaction": "Satisfaction rate"
+        }
+    },
+    "partners_section": {
+        "badge": "Our partners",
+        "title": "World-class",
+        "title_accent": "reference brands",
+        "description": "GNM is a certified partner of the largest technology brands to guarantee you the best solutions."
+    },
+    "services_section": {
+        "badge": "Our Expertises",
+        "title": "4 centers of",
+        "title_accent": "services",
+        "description": "A comprehensive offer to cover all your technological and IT needs.",
+        "learn_more": "Learn more",
+        "poles": {
+            "p1": {
+                "title": "IT Infrastructure & Networks",
+                "desc": "Design, deployment, and maintenance of your network infrastructures. Structured cabling, switches, routers, Wi-Fi access points.",
+                "f1": "LAN / WAN",
+                "f2": "Enterprise Wi-Fi",
+                "f3": "Structured Cabling",
+                "f4": "VPN & Security"
+            },
+            "p2": {
+                "title": "Printing Solutions",
+                "desc": "Distribution and maintenance of printing solutions (HP, Canon). Fleet management, consumables, and maintenance contracts.",
+                "f1": "Printers & MFP",
+                "f2": "Fleet Management",
+                "f3": "Maintenance Contracts",
+                "f4": "Authorized Consumables"
+            },
+            "p3": {
+                "title": "Cybersecurity",
+                "desc": "Protection of your information systems. Firewalls, antivirus, security audit, team training.",
+                "f1": "Firewall & Antivirus",
+                "f2": "Security Audit",
+                "f3": "Backup & Recovery",
+                "f4": "Awareness Training"
+            },
+            "p4": {
+                "title": "Training & Consulting",
+                "desc": "Certification training and strategic support. Microsoft, Cisco, accounting, management, and leadership.",
+                "f1": "IT Certifications",
+                "f2": "Office Software Training",
+                "f3": "Strategic Consulting",
+                "f4": "Technical Support"
+            }
+        }
+    },
+    "logos_section": {
+        "partners_badge": "Technology Partners",
+        "partners_title": "CERTIFIED ECOSYSTEM",
+        "clients_badge": "Our Client Success List",
+        "clients_title": "They build their future \n with",
+        "clients_trust": "Over 150 institutions \n trust us.",
+        "cta_title": "YOUR NEXT STEP \n STARTS",
+        "cta_accent": "HERE.",
+        "cta_desc": "Tell us how we can propel your infrastructure forward.",
+        "cta_button": "GET IN TOUCH"
+    },
+    "clients_section": {
+        "badge": "References",
+        "title": "They",
+        "title_accent": "trust us",
+        "description": "For over 5 years, GNM has been supporting the largest institutions and companies in Togo and the sub-region.",
+        "bottom_note": "And many other public and private structures and NGOs across Togo...",
+        "sectors": {
+            "finance": "Finance",
+            "transport": "Transport",
+            "public": "Public",
+            "telecom": "Telecom",
+            "health": "Health",
+            "energy": "Energy",
+            "education": "Education"
+        }
+    },
+    "cta": {
+        "badge": "Contact Us",
+        "title": "Get your",
+        "title_accent": "free quote",
+        "description": "Our expert team responds within 24 hours to analyze your needs and propose the best-suited solution.",
+        "benefits": {
+            "b1": "Response in less than 24h",
+            "b2": "Free personalized quote",
+            "b3": "Certified experts available",
+            "b4": "Turnkey accompaniment"
+        },
+        "form": {
+            "title": "Your request",
+            "name": "Full Name *",
+            "email": "Email *",
+            "company": "Company",
+            "phone": "Phone",
+            "service": "Desired Service *",
+            "service_placeholder": "Choose a service...",
+            "service_options": {
+                "infra": "IT Infrastructure & Networks",
+                "print": "Printing Solutions",
+                "cyber": "Cybersecurity",
+                "formation": "Training & Consulting",
+                "support": "Support & Maintenance",
+                "other": "Other"
+            },
+            "message": "Your message",
+            "placeholder_name": "John Doe",
+            "placeholder_email": "john{'@'}company.com",
+            "placeholder_company": "Your company",
+            "placeholder_message": "Describe your needs...",
+            "submit": "Send my request",
+            "submitting": "Sending...",
+            "success_title": "Request sent!",
+            "success_desc": "We will contact you within 24 hours.",
+            "new_request": "New request"
+        }
+    },
+    "footer": {
+        "description": "GNM - Your trusted partner for innovative and sustainable solutions.",
+        "contact_title": "Contact",
+        "follow": "Follow us",
+        "rights": "All rights reserved By Neostart.",
+        "address_label": "Hedzranawoe (Near BIA Bank), Lome"
+    },
+    "about": {
+        "seo": {
+            "title": "About | GNM - Generation New Managers",
+            "desc": "Discover GNM's history, vision, and values. Your trusted partner for digital transformation in Togo."
+        },
+        "hero": {
+            "badge": "OUR IDENTITY",
+            "title": "Building the foundation of",
+            "title_accent": "your digital success.",
+            "description": "GNM is the leading integrator of cutting-edge technological solutions and the strategic partner for institutions seeking digital performance."
+        },
+        "story": {
+            "title": "More than just an IT company.",
+            "p1": "For over 5 years, GNM has been supporting Togolese institutions in the complex challenges of the digital age. Our approach is based on a unique synergy between strategic consulting and technical expertise.",
+            "p2": "We believe technology should be an invisible but powerful driver of your growth. That's why we don't just install solutions; we design resilient ecosystems."
+        },
+        "mission": {
+            "title": "Our Mission",
+            "desc": "Guarantee our professional partners access to freedom, mobility, and modernity through authentic and high-performance solutions."
+        },
+        "vision": {
+            "title": "Our Vision",
+            "desc": "Become the catalyst for digital transformation in Africa, a key reference in Togo and on the continent."
+        },
+        "triptyque": {
+            "badge": "Core Values",
+            "title": "The GNM Triptych",
+            "integrity": {
+                "title": "Integrity",
+                "desc": "The foundation of our daily commitment to a sustainable relationship."
+            },
+            "availability": {
+                "title": "Availability",
+                "desc": "A constant presence to ensure the continuity of your operations."
+            },
+            "efficiency": {
+                "title": "Efficiency",
+                "desc": "Concrete and optimized results for every technological challenge."
+            }
+        },
+        "differential": {
+            "badge": "Our Differential",
+            "title": "Why trust your IT to GNM?",
+            "description": "We don't just sell equipment; we build trust-based relationships based on measurable results.",
+            "v1": {
+                "title": "Guaranteed Authenticity",
+                "desc": "Official partnerships (HP, Canon, Cisco, MikroTik) eliminating any risk of counterfeiting."
+            },
+            "v2": {
+                "title": "Multidisciplinary Expertise",
+                "desc": "Unique ability to manage IT, security, and innovation under one roof."
+            },
+            "v3": {
+                "title": "24/7 Availability",
+                "desc": "Permanent technical support essential to minimize your service disruptions."
+            },
+            "v4": {
+                "title": "Performance & Price",
+                "desc": "Optimized supply chains for rates adapted to the African market."
+            }
+        },
+        "cta": {
+            "title": "Ready to transform your infrastructure?",
+            "button": "CONTACT US"
+        }
+    },
+    "contact": {
+        "seo": {
+            "title": "Contact | GNM - Your local IT partner",
+            "desc": "A question? A project? Contact the GNM team in Lome. We are at your service to accompany you."
+        },
+        "header": {
+            "badge": "Open for discussion",
+            "title": "LET'S TALK ABOUT",
+            "title_accent": "YOUR FUTURE."
+        },
+        "form": {
+            "name": "Full Name",
+            "email": "Email Address",
+            "subject": "Message Subject",
+            "project": "Your vision or project",
+            "placeholder_name": "John Doe",
+            "placeholder_email": "john{'@'}company.tg",
+            "placeholder_project": "Briefly describe your needs...",
+            "submit": "SEND MESSAGE",
+            "options": {
+                "strat": "Strategic Consulting Request",
+                "infra": "Infrastructure & Networking",
+                "print": "Printing Solutions",
+                "support": "Technical Support"
+            }
+        },
+        "info": {
+            "labels": {
+                "address": "Headquarters",
+                "email": "Professional Email",
+                "phone": "Direct Lines"
+            }
+        }
+    },
+    "blog": {
+        "seo": {
+            "title": "Insights & News | GNM Blog",
+            "desc": "All the latest news on IT, networking, and innovation in Togo."
+        },
+        "header": {
+            "badge": "Insights & News",
+            "title": "BLOG &",
+            "title_accent": "NEWS",
+            "description": "Technology insights, practical guides, and GNM news to stay at the leading edge of innovation."
+        },
+        "categories": {
+            "all": "All Articles",
+            "actu": "GNM News",
+            "tech": "IT Technology",
+            "impression": "Printing & Office",
+            "reseau": "Network & Security",
+            "formation": "Training & Consulting",
+            "partenaires": "Partners"
+        },
+        "no_access": "Read unavailable"
+    },
+    "blog_card": {
+        "featured": "Featured",
+        "reading_time": "min read",
+        "read_article": "Read article",
+        "read": "Read"
+    }
+}
